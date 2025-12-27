@@ -1,0 +1,64 @@
+{% extends "base.html" %}
+{% block title %}Encode | Steganografi LSB{% endblock %}
+
+{% block content %}
+<div class="glass-card">
+    <h3 class="fw-bold mb-4">Encode Pesan Rahasia</h3>
+
+    <form method="POST" enctype="multipart/form-data">
+        <!-- INPUT GAMBAR -->
+        <div class="mb-3">
+            <label class="form-label">Gambar (PNG disarankan)</label>
+            <input 
+                type="file" 
+                class="form-control" 
+                name="image" 
+                accept="image/*"
+                onchange="previewImage(event)"
+                required
+            >
+        </div>
+
+        <!-- PREVIEW GAMBAR -->
+        <div class="mb-4 text-center">
+            <img 
+                id="imagePreview" 
+                src="" 
+                alt="Preview Gambar"
+                class="img-fluid rounded shadow"
+                style="max-height:300px; display:none;"
+            >
+        </div>
+
+        <!-- PESAN -->
+        <div class="mb-3">
+            <label class="form-label">Pesan Rahasia</label>
+            <textarea 
+                class="form-control" 
+                name="message" 
+                rows="4" 
+                placeholder="Masukkan pesan rahasia..."
+                required
+            ></textarea>
+        </div>
+
+        <!-- BUTTON -->
+        <button type="submit" class="btn btn-main">
+            <i class="fa-solid fa-lock me-1"></i> Encode & Download
+        </button>
+    </form>
+</div>
+
+<!-- SCRIPT PREVIEW -->
+<script>
+function previewImage(event) {
+    const img = document.getElementById('imagePreview');
+    const file = event.target.files[0];
+
+    if (file) {
+        img.src = URL.createObjectURL(file);
+        img.style.display = 'block';
+    }
+}
+</script>
+{% endblock %}

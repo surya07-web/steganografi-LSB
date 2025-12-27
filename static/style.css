@@ -1,0 +1,112 @@
+/* ===== GLOBAL ===== */
+body {
+    background: radial-gradient(circle at top, #0b1220, #020617);
+    color: #e5e7eb;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+/* ===== NAVBAR ===== */
+.navbar-custom {
+    background: linear-gradient(90deg, #020617, #0b1220);
+    padding: 14px 0;
+    border-bottom: 1px solid #1e293b;
+}
+
+.navbar-brand {
+    color: #e5e7eb !important;
+}
+
+.nav-link {
+    color: #94a3b8 !important;
+    font-weight: 500;
+}
+
+.nav-link:hover {
+    color: #38bdf8 !important;
+}
+
+/* ===== CARD / SURFACE ===== */
+.glass-card {
+    background: linear-gradient(180deg, #111827, #020617);
+    border-radius: 18px;
+    padding: 40px;
+    box-shadow: 0 25px 60px rgba(0,0,0,0.6);
+    border: 1px solid #1e293b;
+}
+
+/* ===== BUTTON ===== */
+.btn-main {
+    background: linear-gradient(135deg, #38bdf8, #0284c7);
+    border: none;
+    color: #020617;
+    font-weight: 600;
+}
+
+.btn-main:hover {
+    opacity: 0.9;
+}
+
+.btn-outline-main {
+    border: 1px solid #38bdf8;
+    color: #38bdf8;
+}
+
+.btn-outline-main:hover {
+    background: #38bdf8;
+    color: #020617;
+}
+
+/* ===== TEXT ===== */
+h1, h2, h3, h4, h5 {
+    color: #f8fafc;
+}
+
+.text-muted {
+    color: #94a3b8 !important;
+}
+
+/* ===== FEATURE ICON ===== */
+.feature-icon {
+    font-size: 34px;
+    color: #38bdf8;
+    margin-bottom: 12px;
+}
+
+/* ===== FORM ===== */
+.form-control {
+    background-color: #020617;
+    border: 1px solid #1e293b;
+    color: #e5e7eb;
+}
+
+.form-control:focus {
+    background-color: #020617;
+    color: #e5e7eb;
+    border-color: #38bdf8;
+    box-shadow: 0 0 0 0.15rem rgba(56,189,248,0.25);
+}
+
+/* ===== ALERT ===== */
+.alert-info {
+    background: #020617;
+    border: 1px solid #38bdf8;
+    color: #e5e7eb;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+    background: #020617;
+    border-top: 1px solid #1e293b;
+    color: #64748b;
+}
+
+/* ===== PAGE TRANSITION ===== */
+.page-transition {
+    opacity: 0;
+    transition: opacity 0.4s ease-in-out;
+}
+
+.page-transition.show {
+    opacity: 1;
+}
+

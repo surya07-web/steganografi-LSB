@@ -1,0 +1,102 @@
+{% extends "base.html" %}
+{% block title %}Home | Steganografi LSB{% endblock %}
+
+{% block content %}
+
+<!-- HERO SECTION -->
+<section class="glass-card text-center mb-5">
+    <h1 class="fw-bold mb-3">Steganografi LSB</h1>
+    <p class="text-muted mb-4">
+        Aplikasi web untuk menyisipkan dan mengekstrak pesan rahasia
+        ke dalam citra digital menggunakan metode
+        <b>Least Significant Bit (LSB)</b>.
+    </p>
+
+    <a href="/encode" class="btn btn-main btn-lg me-2">
+        <i class="fa-solid fa-shield-halved me-1"></i> Mulai Encode
+    </a>
+    <a href="/decode" class="btn btn-outline-main btn-lg">
+        <i class="fa-solid fa-unlock me-1"></i> Decode Pesan
+    </a>
+</section>
+
+<!-- ABOUT -->
+<section class="mb-5">
+    <div class="row align-items-center">
+        <div class="col-md-6 mb-4">
+            <h3 class="fw-bold mb-3">Apa itu Steganografi?</h3>
+            <p class="text-muted">
+                Steganografi adalah teknik penyembunyian informasi
+                ke dalam media digital sehingga keberadaan pesan
+                tidak dapat terdeteksi secara kasat mata.
+            </p>
+            <p class="text-muted">
+                Pada aplikasi ini digunakan metode <b>Least Significant Bit (LSB)</b>,
+                yaitu menyisipkan data pada bit paling rendah dari piksel citra.
+            </p>
+        </div>
+
+        <div class="col-md-6">
+            <div class="glass-card">
+                <ul class="list-unstyled mb-0">
+                    <li class="mb-3">
+                        <i class="fa-solid fa-image text-info me-2"></i>
+                        Media: Citra Digital
+                    </li>
+                    <li class="mb-3">
+                        <i class="fa-solid fa-code text-info me-2"></i>
+                        Metode: Least Significant Bit
+                    </li>
+                    <li class="mb-3">
+                        <i class="fa-solid fa-lock text-info me-2"></i>
+                        Fokus: Keamanan Informasi
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FEATURE -->
+<section class="row text-center g-4">
+    <div class="col-md-4">
+        <div class="glass-card h-100">
+            <div class="feature-icon">
+                <i class="fa-solid fa-file-shield"></i>
+            </div>
+            <h5>Encode Pesan</h5>
+            <p class="text-muted small">
+                Menyisipkan pesan rahasia ke dalam gambar tanpa
+                mengubah tampilan visual secara signifikan.
+            </p>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="glass-card h-100">
+            <div class="feature-icon">
+                <i class="fa-solid fa-unlock-keyhole"></i>
+            </div>
+            <h5>Decode Pesan</h5>
+            <p class="text-muted small">
+                Mengekstrak pesan rahasia dari gambar
+                steganografi yang telah diencode.
+            </p>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="glass-card h-100">
+            <div class="feature-icon">
+                <i class="fa-solid fa-shield"></i>
+            </div>
+            <h5>Keamanan</h5>
+            <p class="text-muted small">
+                Pesan tidak dapat dikenali secara langsung
+                oleh pihak yang tidak berwenang.
+            </p>
+        </div>
+    </div>
+</section>
+
+{% endblock %}
